@@ -150,7 +150,7 @@ See [docs/TESTING.md](docs/TESTING.md) for detailed testing strategies.
 
 - **[ARCHITECTURE.md](docs/ARCHITECTURE.md)** – System design, data flow, and service interactions
 - **[ROADMAP.md](ROADMAP.md)** – Implementation timeline and planned features
-- **[ENVIRONMENT.md](docs/ENVIRONMENT.md)** – Complete environment variable reference
+- **[.env.example](.env.example)** – Environment variable template (see [OPERATIONS.md](docs/OPERATIONS.md) for usage)
 - **[OPERATIONS.md](docs/OPERATIONS.md)** – Troubleshooting and operational guides
 - **[TESTING.md](docs/TESTING.md)** – Test strategies and commands
 - **[dashboard/README.md](dashboard/README.md)** – Dashboard-specific setup and development
